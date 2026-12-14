@@ -1,0 +1,333 @@
+---
+tags: [index]
+---
+# Reading List
+
+Tick each issue off as you read it. Tap an issue to open its note.
+
+Core and Extended issues are mixed together in cover-date order. Skip the Extended lines to read Core only.
+
+
+## [[1939–1942 Golden Age]]
+
+- [ ] Oct 1939: [[Marvel Comics 1|Marvel Comics #1]] (Core)
+- [ ] Dec 1939: [[Marvel Mystery Comics 2|Marvel Mystery Comics #2]] (Core)
+- [ ] Jan 1940: [[Marvel Mystery Comics 3|Marvel Mystery Comics #3]] (Core)
+- [ ] Jan 1940: [[Daring Mystery Comics 1|Daring Mystery Comics #1]] (Extended)
+- [ ] Feb 1940: [[Marvel Mystery Comics 4|Marvel Mystery Comics #4]] (Core)
+- [ ] Feb 1940: [[Daring Mystery Comics 2|Daring Mystery Comics #2]] (Extended)
+- [ ] Mar 1940: [[Marvel Mystery Comics 5|Marvel Mystery Comics #5]] (Core)
+- [ ] Apr 1940: [[Marvel Mystery Comics 6|Marvel Mystery Comics #6]] (Core)
+- [ ] Apr 1940: [[Daring Mystery Comics 3|Daring Mystery Comics #3]] (Extended)
+- [ ] May 1940: [[Marvel Mystery Comics 7|Marvel Mystery Comics #7]] (Core)
+- [ ] May 1940: [[Daring Mystery Comics 4|Daring Mystery Comics #4]] (Extended)
+- [ ] Jun 1940: [[Marvel Mystery Comics 8|Marvel Mystery Comics #8]] (Core)
+- [ ] Jun 1940: [[Daring Mystery Comics 5|Daring Mystery Comics #5]] (Extended)
+- [ ] Jun 1940: [[Mystic Comics 3|Mystic Comics #3]] (Extended)
+- [ ] Jul 1940: [[Marvel Mystery Comics 9|Marvel Mystery Comics #9]] (Core)
+- [ ] Aug 1940: [[Marvel Mystery Comics 10|Marvel Mystery Comics #10]] (Core)
+- [ ] Aug 1940: [[Red Raven Comics 1|Red Raven Comics #1]] (Extended)
+- [ ] Sep 1940: [[Marvel Mystery Comics 11|Marvel Mystery Comics #11]] (Core)
+- [ ] Sep 1940: [[Human Torch 2|Human Torch #2]] (Core)
+- [ ] Sep 1940: [[Daring Mystery Comics 6|Daring Mystery Comics #6]] (Extended)
+- [ ] Oct 1940: [[Marvel Mystery Comics 12|Marvel Mystery Comics #12]] (Core)
+- [ ] Nov 1940: [[Marvel Mystery Comics 13|Marvel Mystery Comics #13]] (Core)
+- [ ] Nov 1940: [[Human Torch 3|Human Torch #3]] (Core)
+- [ ] Dec 1940: [[Marvel Mystery Comics 14|Marvel Mystery Comics #14]] (Core)
+- [ ] Jan 1941: [[Marvel Mystery Comics 15|Marvel Mystery Comics #15]] (Core)
+- [ ] Feb 1941: [[Marvel Mystery Comics 16|Marvel Mystery Comics #16]] (Core)
+- [ ] Mar 1941: [[Marvel Mystery Comics 17|Marvel Mystery Comics #17]] (Core)
+- [ ] Mar 1941: [[Captain America Comics 1|Captain America Comics #1]] (Core)
+- [ ] Apr 1941: [[Marvel Mystery Comics 18|Marvel Mystery Comics #18]] (Core)
+- [ ] Apr 1941: [[Captain America Comics 2|Captain America Comics #2]] (Core)
+- [ ] Apr 1941: [[Human Torch 4|Human Torch #4]] (Core)
+- [ ] Apr 1941: [[Sub-Mariner Comics 1|Sub-Mariner Comics #1]] (Core)
+- [ ] Apr 1941: [[Daring Mystery Comics 7|Daring Mystery Comics #7]] (Extended)
+- [ ] May 1941: [[Marvel Mystery Comics 19|Marvel Mystery Comics #19]] (Core)
+- [ ] May 1941: [[Captain America Comics 3|Captain America Comics #3]] (Core)
+- [ ] Jun 1941: [[Marvel Mystery Comics 20|Marvel Mystery Comics #20]] (Core)
+- [ ] Jun 1941: [[Captain America Comics 4|Captain America Comics #4]] (Core)
+- [ ] Jun 1941: [[Human Torch 5|Human Torch #5]] (Core)
+- [ ] Jun 1941: [[Sub-Mariner Comics 2|Sub-Mariner Comics #2]] (Core)
+- [ ] Jun 1941: [[All-Winners Comics 1|All-Winners Comics #1]] (Core)
+- [ ] Jul 1941: [[Marvel Mystery Comics 21|Marvel Mystery Comics #21]] (Core)
+- [ ] Aug 1941: [[Marvel Mystery Comics 22|Marvel Mystery Comics #22]] (Core)
+- [ ] Aug 1941: [[Captain America Comics 5|Captain America Comics #5]] (Core)
+- [ ] Aug 1941: [[U.S.A. Comics 1|U.S.A. Comics #1]] (Extended)
+- [ ] Sep 1941: [[Marvel Mystery Comics 23|Marvel Mystery Comics #23]] (Core)
+- [ ] Sep 1941: [[Captain America Comics 6|Captain America Comics #6]] (Core)
+- [ ] Sep 1941: [[Sub-Mariner Comics 3|Sub-Mariner Comics #3]] (Core)
+- [ ] Sep 1941: [[All-Winners Comics 2|All-Winners Comics #2]] (Core)
+- [ ] Oct 1941: [[Marvel Mystery Comics 24|Marvel Mystery Comics #24]] (Core)
+- [ ] Oct 1941: [[Captain America Comics 7|Captain America Comics #7]] (Core)
+- [ ] Nov 1941: [[Marvel Mystery Comics 25|Marvel Mystery Comics #25]] (Core)
+- [ ] Nov 1941: [[Captain America Comics 8|Captain America Comics #8]] (Core)
+- [ ] Nov 1941: [[Human Torch 6|Human Torch #6]] (Core)
+- [ ] Nov 1941: [[Sub-Mariner Comics 4|Sub-Mariner Comics #4]] (Core)
+- [ ] Nov 1941: [[U.S.A. Comics 2|U.S.A. Comics #2]] (Extended)
+- [ ] Dec 1941: [[Marvel Mystery Comics 26|Marvel Mystery Comics #26]] (Core)
+- [ ] Dec 1941: [[Captain America Comics 9|Captain America Comics #9]] (Core)
+- [ ] Dec 1941: [[All-Winners Comics 3|All-Winners Comics #3]] (Core)
+- [ ] Jan 1942: [[Marvel Mystery Comics 27|Marvel Mystery Comics #27]] (Core)
+- [ ] Jan 1942: [[Captain America Comics 10|Captain America Comics #10]] (Core)
+- [ ] Jan 1942: [[Daring Mystery Comics 8|Daring Mystery Comics #8]] (Extended)
+- [ ] Jan 1942: [[U.S.A. Comics 3|U.S.A. Comics #3]] (Extended)
+- [ ] Feb 1942: [[Marvel Mystery Comics 28|Marvel Mystery Comics #28]] (Core)
+- [ ] Feb 1942: [[Captain America Comics 11|Captain America Comics #11]] (Core)
+- [ ] Mar 1942: [[Captain America Comics 12|Captain America Comics #12]] (Core)
+- [ ] Mar 1942: [[All-Winners Comics 4|All-Winners Comics #4]] (Core)
+- [ ] Apr 1942: [[Captain America Comics 13|Captain America Comics #13]] (Core)
+- [ ] Apr 1942: [[Human Torch 7|Human Torch #7]] (Core)
+- [ ] Apr 1942: [[Sub-Mariner Comics 5|Sub-Mariner Comics #5]] (Core)
+- [ ] May 1942: [[Captain America Comics 14|Captain America Comics #14]] (Core)
+- [ ] May 1942: [[U.S.A. Comics 4|U.S.A. Comics #4]] (Extended)
+- [ ] Jun 1942: [[Captain America Comics 15|Captain America Comics #15]] (Core)
+- [ ] Jun 1942: [[Human Torch 8|Human Torch #8]] (Core)
+- [ ] Jun 1942: [[Sub-Mariner Comics 6|Sub-Mariner Comics #6]] (Core)
+- [ ] Jun 1942: [[All-Winners Comics 5|All-Winners Comics #5]] (Core)
+- [ ] Jul 1942: [[Captain America Comics 16|Captain America Comics #16]] (Core)
+- [ ] Aug 1942: [[Captain America Comics 17|Captain America Comics #17]] (Core)
+- [ ] Sep 1942: [[Captain America Comics 18|Captain America Comics #18]] (Core)
+- [ ] Sep 1942: [[Human Torch 9|Human Torch #9]] (Core)
+- [ ] Sep 1942: [[Sub-Mariner Comics 7|Sub-Mariner Comics #7]] (Core)
+- [ ] Sep 1942: [[All-Winners Comics 6|All-Winners Comics #6]] (Core)
+- [ ] Oct 1942: [[Captain America Comics 19|Captain America Comics #19]] (Core)
+- [ ] Nov 1942: [[Captain America Comics 20|Captain America Comics #20]] (Core)
+- [ ] Nov 1942: [[Human Torch 10|Human Torch #10]] (Core)
+- [ ] Nov 1942: [[Sub-Mariner Comics 8|Sub-Mariner Comics #8]] (Core)
+- [ ] Nov 1942: [[All-Winners Comics 7|All-Winners Comics #7]] (Core)
+
+## [[1943–1949 War's End and Postwar]]
+
+- [ ] Apr 1943: [[Human Torch 11|Human Torch #11]] (Core)
+- [ ] Apr 1943: [[All-Winners Comics 8|All-Winners Comics #8]] (Core)
+- [ ] Jun 1943: [[Human Torch 12|Human Torch #12]] (Core)
+- [ ] Jun 1943: [[All-Winners Comics 9|All-Winners Comics #9]] (Core)
+- [ ] Sep 1943: [[All-Winners Comics 10|All-Winners Comics #10]] (Core)
+- [ ] Nov 1943: [[All-Winners Comics 11|All-Winners Comics #11]] (Core)
+- [ ] Apr 1944: [[All-Winners Comics 12|All-Winners Comics #12]] (Core)
+- [ ] Sep 1944: [[All-Winners Comics 13|All-Winners Comics #13]] (Core)
+- [ ] Nov 1944: [[All-Winners Comics 14|All-Winners Comics #14]] (Core)
+- [ ] Sep 1946: [[Sub-Mariner Comics 21|Sub-Mariner Comics #21]] (Core)
+- [ ] Apr 1947: [[Sub-Mariner Comics 22|Sub-Mariner Comics #22]] (Core)
+- [ ] May 1947: [[Marvel Mystery Comics 82|Marvel Mystery Comics #82]] (Core)
+- [ ] Jun 1947: [[Sub-Mariner Comics 23|Sub-Mariner Comics #23]] (Core)
+- [ ] Sep 1947: [[Human Torch 28|Human Torch #28]] (Core)
+- [ ] Oct 1947: [[Marvel Mystery Comics 84|Marvel Mystery Comics #84]] (Core)
+- [ ] Nov 1947: [[Sub-Mariner Comics 24|Sub-Mariner Comics #24]] (Core)
+- [ ] Feb 1948: [[Marvel Mystery Comics 85|Marvel Mystery Comics #85]] (Core)
+- [ ] Apr 1948: [[Blonde Phantom Comics 17|Blonde Phantom Comics #17]] (Extended)
+- [ ] May 1948: [[Human Torch 30|Human Torch #30]] (Core)
+- [ ] Jun 1948: [[Marvel Mystery Comics 86|Marvel Mystery Comics #86]] (Core)
+- [ ] Jun 1948: [[Sub-Mariner Comics 26|Sub-Mariner Comics #26]] (Core)
+- [ ] Aug 1948: [[Sub-Mariner Comics 27|Sub-Mariner Comics #27]] (Core)
+- [ ] Aug 1948: [[Namora 1|Namora #1]] (Extended)
+- [ ] Aug 1948: [[Venus 1|Venus #1]] (Extended)
+- [ ] Oct 1948: [[Sub-Mariner Comics 28|Sub-Mariner Comics #28]] (Core)
+- [ ] Oct 1948: [[Namora 2|Namora #2]] (Extended)
+- [ ] Oct 1948: [[Venus 2|Venus #2]] (Extended)
+- [ ] Dec 1948: [[Sub-Mariner Comics 29|Sub-Mariner Comics #29]] (Core)
+- [ ] Dec 1948: [[Namora 3|Namora #3]] (Extended)
+- [ ] Dec 1948: [[Venus 3|Venus #3]] (Extended)
+- [ ] Feb 1949: [[Marvel Mystery Comics 90|Marvel Mystery Comics #90]] (Core)
+- [ ] Feb 1949: [[Sub-Mariner Comics 30|Sub-Mariner Comics #30]] (Core)
+- [ ] Apr 1949: [[Marvel Mystery Comics 91|Marvel Mystery Comics #91]] (Core)
+- [ ] Apr 1949: [[Venus 4|Venus #4]] (Extended)
+- [ ] Jun 1949: [[Sub-Mariner Comics 32|Sub-Mariner Comics #32]] (Core)
+- [ ] Jun 1949: [[Venus 5|Venus #5]] (Extended)
+- [ ] Aug 1949: [[Venus 6|Venus #6]] (Extended)
+- [ ] Nov 1949: [[Venus 7|Venus #7]] (Extended)
+
+## [[1950–1956 Atlas Revival]]
+
+- [ ] Feb 1950: [[Venus 8|Venus #8]] (Extended)
+- [ ] May 1950: [[Venus 9|Venus #9]] (Extended)
+- [ ] Dec 1950: [[Marvel Boy 1|Marvel Boy #1]] (Extended)
+- [ ] Feb 1951: [[Marvel Boy 2|Marvel Boy #2]] (Extended)
+- [ ] Apr 1951: [[Astonishing 3|Astonishing #3]] (Extended)
+- [ ] Jun 1951: [[Astonishing 4|Astonishing #4]] (Extended)
+- [ ] Aug 1951: [[Astonishing 5|Astonishing #5]] (Extended)
+- [ ] Oct 1951: [[Astonishing 6|Astonishing #6]] (Extended)
+- [ ] Dec 1953: [[Young Men 24|Young Men #24]] (Core)
+- [ ] Feb 1954: [[Young Men 25|Young Men #25]] (Core)
+- [ ] Mar 1954: [[Young Men 26|Young Men #26]] (Core)
+- [ ] Apr 1954: [[Young Men 27|Young Men #27]] (Core)
+- [ ] Apr 1954: [[Human Torch 36|Human Torch #36]] (Core)
+- [ ] Apr 1954: [[Sub-Mariner 33|Sub-Mariner #33]] (Core)
+- [ ] May 1954: [[Captain America 76|Captain America #76]] (Core)
+- [ ] May 1954: [[Men's Adventures 27|Men's Adventures #27]] (Core)
+- [ ] Jun 1954: [[Young Men 28|Young Men #28]] (Core)
+- [ ] Jun 1954: [[Human Torch 37|Human Torch #37]] (Core)
+- [ ] Jun 1954: [[Sub-Mariner 34|Sub-Mariner #34]] (Core)
+- [ ] Jul 1954: [[Captain America 77|Captain America #77]] (Core)
+- [ ] Jul 1954: [[Men's Adventures 28|Men's Adventures #28]] (Core)
+- [ ] Aug 1954: [[Human Torch 38|Human Torch #38]] (Core)
+- [ ] Aug 1954: [[Sub-Mariner 35|Sub-Mariner #35]] (Core)
+- [ ] Sep 1954: [[Captain America 78|Captain America #78]] (Core)
+- [ ] Sep 1954: [[Sub-Mariner 36|Sub-Mariner #36]] (Core)
+- [ ] Dec 1954: [[Sub-Mariner 37|Sub-Mariner #37]] (Core)
+- [ ] Feb 1955: [[Sub-Mariner 38|Sub-Mariner #38]] (Core)
+- [ ] Apr 1955: [[Sub-Mariner 39|Sub-Mariner #39]] (Core)
+- [ ] May 1955: [[Black Knight 1|Black Knight #1]] (Extended)
+- [ ] Jun 1955: [[Sub-Mariner 40|Sub-Mariner #40]] (Core)
+- [ ] Jul 1955: [[Black Knight 2|Black Knight #2]] (Extended)
+- [ ] Aug 1955: [[Sub-Mariner 41|Sub-Mariner #41]] (Core)
+- [ ] Sep 1955: [[Black Knight 3|Black Knight #3]] (Extended)
+- [ ] Oct 1955: [[Sub-Mariner 42|Sub-Mariner #42]] (Core)
+- [ ] Nov 1955: [[Black Knight 4|Black Knight #4]] (Extended)
+- [ ] Apr 1956: [[Black Knight 5|Black Knight #5]] (Extended)
+
+## [[1951–1961 Monster Era (Optional)]]
+
+- [ ] Jun 1951: [[Strange Tales 1|Strange Tales #1]]
+- [ ] Aug 1951: [[Strange Tales 2|Strange Tales #2]]
+- [ ] Oct 1951: [[Strange Tales 3|Strange Tales #3]]
+- [ ] Dec 1951: [[Strange Tales 4|Strange Tales #4]]
+- [ ] Feb 1952: [[Strange Tales 5|Strange Tales #5]]
+- [ ] Apr 1952: [[Strange Tales 6|Strange Tales #6]]
+- [ ] Jun 1952: [[Strange Tales 7|Strange Tales #7]]
+- [ ] Jun 1952: [[Journey into Mystery 1|Journey into Mystery #1]]
+- [ ] Jul 1952: [[Strange Tales 8|Strange Tales #8]]
+- [ ] Aug 1952: [[Strange Tales 9|Strange Tales #9]]
+- [ ] Aug 1952: [[Journey into Mystery 2|Journey into Mystery #2]]
+- [ ] Sep 1952: [[Strange Tales 10|Strange Tales #10]]
+- [ ] Oct 1952: [[Strange Tales 11|Strange Tales #11]]
+- [ ] Oct 1952: [[Journey into Mystery 3|Journey into Mystery #3]]
+- [ ] Nov 1952: [[Strange Tales 12|Strange Tales #12]]
+- [ ] Dec 1952: [[Strange Tales 13|Strange Tales #13]]
+- [ ] Dec 1952: [[Journey into Mystery 4|Journey into Mystery #4]]
+- [ ] Jan 1953: [[Strange Tales 14|Strange Tales #14]]
+- [ ] Feb 1953: [[Strange Tales 15|Strange Tales #15]]
+- [ ] Feb 1953: [[Journey into Mystery 5|Journey into Mystery #5]]
+- [ ] Mar 1953: [[Strange Tales 16|Strange Tales #16]]
+- [ ] Mar 1953: [[Journey into Mystery 6|Journey into Mystery #6]]
+- [ ] Apr 1953: [[Strange Tales 17|Strange Tales #17]]
+- [ ] Apr 1953: [[Journey into Mystery 7|Journey into Mystery #7]]
+- [ ] May 1953: [[Strange Tales 18|Strange Tales #18]]
+- [ ] May 1953: [[Journey into Mystery 8|Journey into Mystery #8]]
+- [ ] Jun 1953: [[Strange Tales 19|Strange Tales #19]]
+- [ ] Jun 1953: [[Journey into Mystery 9|Journey into Mystery #9]]
+- [ ] Jul 1953: [[Strange Tales 20|Strange Tales #20]]
+- [ ] Jul 1953: [[Journey into Mystery 10|Journey into Mystery #10]]
+- [ ] Aug 1953: [[Strange Tales 21|Strange Tales #21]]
+- [ ] Aug 1953: [[Journey into Mystery 11|Journey into Mystery #11]]
+- [ ] Sep 1953: [[Strange Tales 22|Strange Tales #22]]
+- [ ] Sep 1953: [[Journey into Mystery 12|Journey into Mystery #12]]
+- [ ] Oct 1953: [[Strange Tales 23|Strange Tales #23]]
+- [ ] Dec 1953: [[Strange Tales 24|Strange Tales #24]]
+- [ ] Dec 1953: [[Journey into Mystery 13|Journey into Mystery #13]]
+- [ ] Feb 1954: [[Strange Tales 25|Strange Tales #25]]
+- [ ] Feb 1954: [[Journey into Mystery 14|Journey into Mystery #14]]
+- [ ] Mar 1954: [[Strange Tales 26|Strange Tales #26]]
+- [ ] Apr 1954: [[Strange Tales 27|Strange Tales #27]]
+- [ ] Apr 1954: [[Journey into Mystery 15|Journey into Mystery #15]]
+- [ ] May 1954: [[Strange Tales 28|Strange Tales #28]]
+- [ ] Jun 1954: [[Strange Tales 29|Strange Tales #29]]
+- [ ] Jun 1954: [[Journey into Mystery 16|Journey into Mystery #16]]
+- [ ] Jul 1954: [[Strange Tales 30|Strange Tales #30]]
+- [ ] Aug 1954: [[Strange Tales 31|Strange Tales #31]]
+- [ ] Aug 1954: [[Journey into Mystery 17|Journey into Mystery #17]]
+- [ ] Oct 1954: [[Strange Tales 32|Strange Tales #32]]
+- [ ] Oct 1954: [[Journey into Mystery 18|Journey into Mystery #18]]
+- [ ] Nov 1954: [[Journey into Mystery 19|Journey into Mystery #19]]
+- [ ] Dec 1954: [[Strange Tales 33|Strange Tales #33]]
+- [ ] Dec 1954: [[Journey into Mystery 20|Journey into Mystery #20]]
+- [ ] Jan 1955: [[Journey into Mystery 21|Journey into Mystery #21]]
+- [ ] Feb 1955: [[Strange Tales 34|Strange Tales #34]]
+- [ ] Feb 1955: [[Journey into Mystery 22|Journey into Mystery #22]]
+- [ ] Mar 1955: [[Journey into Mystery 23|Journey into Mystery #23]]
+- [ ] Apr 1955: [[Strange Tales 35|Strange Tales #35]]
+- [ ] May 1955: [[Journey into Mystery 24|Journey into Mystery #24]]
+- [ ] Jun 1955: [[Strange Tales 36|Strange Tales #36]]
+- [ ] Jul 1955: [[Journey into Mystery 25|Journey into Mystery #25]]
+- [ ] Aug 1955: [[Strange Tales 37|Strange Tales #37]]
+- [ ] Sep 1955: [[Strange Tales 38|Strange Tales #38]]
+- [ ] Sep 1955: [[Journey into Mystery 26|Journey into Mystery #26]]
+- [ ] Oct 1955: [[Strange Tales 39|Strange Tales #39]]
+- [ ] Oct 1955: [[Journey into Mystery 27|Journey into Mystery #27]]
+- [ ] Nov 1955: [[Strange Tales 40|Strange Tales #40]]
+- [ ] Nov 1955: [[Journey into Mystery 28|Journey into Mystery #28]]
+- [ ] Dec 1955: [[Strange Tales 41|Strange Tales #41]]
+- [ ] Dec 1955: [[Journey into Mystery 29|Journey into Mystery #29]]
+- [ ] Jan 1956: [[Strange Tales 42|Strange Tales #42]]
+- [ ] Jan 1956: [[Journey into Mystery 30|Journey into Mystery #30]]
+- [ ] Feb 1956: [[Strange Tales 43|Strange Tales #43]]
+- [ ] Feb 1956: [[Journey into Mystery 31|Journey into Mystery #31]]
+- [ ] Mar 1956: [[Strange Tales 44|Strange Tales #44]]
+- [ ] Mar 1956: [[Journey into Mystery 32|Journey into Mystery #32]]
+- [ ] Apr 1956: [[Strange Tales 45|Strange Tales #45]]
+- [ ] Apr 1956: [[Journey into Mystery 33|Journey into Mystery #33]]
+- [ ] May 1956: [[Strange Tales 46|Strange Tales #46]]
+- [ ] May 1956: [[Journey into Mystery 34|Journey into Mystery #34]]
+- [ ] Jun 1956: [[Strange Tales 47|Strange Tales #47]]
+- [ ] Jun 1956: [[Journey into Mystery 35|Journey into Mystery #35]]
+- [ ] Jul 1956: [[Strange Tales 48|Strange Tales #48]]
+- [ ] Jul 1956: [[Journey into Mystery 36|Journey into Mystery #36]]
+- [ ] Aug 1956: [[Strange Tales 49|Strange Tales #49]]
+- [ ] Aug 1956: [[Journey into Mystery 37|Journey into Mystery #37]]
+- [ ] Sep 1956: [[Strange Tales 50|Strange Tales #50]]
+- [ ] Sep 1956: [[Journey into Mystery 38|Journey into Mystery #38]]
+- [ ] Oct 1956: [[Strange Tales 51|Strange Tales #51]]
+- [ ] Oct 1956: [[Journey into Mystery 39|Journey into Mystery #39]]
+- [ ] Nov 1956: [[Strange Tales 52|Strange Tales #52]]
+- [ ] Nov 1956: [[Journey into Mystery 40|Journey into Mystery #40]]
+- [ ] Dec 1956: [[Strange Tales 53|Strange Tales #53]]
+- [ ] Jan 1957: [[Strange Tales 54|Strange Tales #54]]
+- [ ] Feb 1957: [[Strange Tales 55|Strange Tales #55]]
+- [ ] Mar 1957: [[Strange Tales 56|Strange Tales #56]]
+- [ ] Apr 1957: [[Strange Tales 57|Strange Tales #57]]
+- [ ] Jan 1959: [[Tales to Astonish 1|Tales to Astonish #1]]
+- [ ] Jan 1959: [[Tales of Suspense 1|Tales of Suspense #1]]
+- [ ] Mar 1959: [[Tales to Astonish 2|Tales to Astonish #2]]
+- [ ] Mar 1959: [[Tales of Suspense 2|Tales of Suspense #2]]
+- [ ] May 1959: [[Tales to Astonish 3|Tales to Astonish #3]]
+- [ ] May 1959: [[Tales of Suspense 3|Tales of Suspense #3]]
+- [ ] Jul 1959: [[Tales to Astonish 4|Tales to Astonish #4]]
+- [ ] Jul 1959: [[Tales of Suspense 4|Tales of Suspense #4]]
+- [ ] Sep 1959: [[Tales to Astonish 5|Tales to Astonish #5]]
+- [ ] Sep 1959: [[Tales of Suspense 5|Tales of Suspense #5]]
+- [ ] Nov 1959: [[Tales to Astonish 6|Tales to Astonish #6]]
+- [ ] Nov 1959: [[Tales of Suspense 6|Tales of Suspense #6]]
+- [ ] Jan 1960: [[Tales to Astonish 7|Tales to Astonish #7]]
+- [ ] Jan 1960: [[Tales of Suspense 7|Tales of Suspense #7]]
+- [ ] Mar 1960: [[Tales to Astonish 8|Tales to Astonish #8]]
+- [ ] Mar 1960: [[Tales of Suspense 8|Tales of Suspense #8]]
+- [ ] May 1960: [[Tales to Astonish 9|Tales to Astonish #9]]
+- [ ] May 1960: [[Tales of Suspense 9|Tales of Suspense #9]]
+- [ ] Jul 1960: [[Tales to Astonish 10|Tales to Astonish #10]]
+- [ ] Jul 1960: [[Tales of Suspense 10|Tales of Suspense #10]]
+- [ ] Sep 1960: [[Tales to Astonish 11|Tales to Astonish #11]]
+- [ ] Sep 1960: [[Tales of Suspense 11|Tales of Suspense #11]]
+- [ ] Oct 1960: [[Tales to Astonish 12|Tales to Astonish #12]]
+- [ ] Nov 1960: [[Journey into Mystery 62|Journey into Mystery #62]]
+- [ ] Nov 1960: [[Tales to Astonish 13|Tales to Astonish #13]]
+- [ ] Nov 1960: [[Tales of Suspense 12|Tales of Suspense #12]]
+- [ ] Dec 1960: [[Tales to Astonish 14|Tales to Astonish #14]]
+- [ ] Jan 1961: [[Tales to Astonish 15|Tales to Astonish #15]]
+- [ ] Jan 1961: [[Tales of Suspense 13|Tales of Suspense #13]]
+- [ ] Feb 1961: [[Tales to Astonish 16|Tales to Astonish #16]]
+- [ ] Feb 1961: [[Tales of Suspense 14|Tales of Suspense #14]]
+- [ ] Mar 1961: [[Tales to Astonish 17|Tales to Astonish #17]]
+- [ ] Mar 1961: [[Tales of Suspense 15|Tales of Suspense #15]]
+- [ ] Apr 1961: [[Tales to Astonish 18|Tales to Astonish #18]]
+- [ ] Apr 1961: [[Tales of Suspense 16|Tales of Suspense #16]]
+- [ ] May 1961: [[Tales to Astonish 19|Tales to Astonish #19]]
+- [ ] May 1961: [[Tales of Suspense 17|Tales of Suspense #17]]
+- [ ] Jun 1961: [[Tales to Astonish 20|Tales to Astonish #20]]
+- [ ] Jun 1961: [[Tales of Suspense 18|Tales of Suspense #18]]
+- [ ] Jun 1961: [[Amazing Adventures 1|Amazing Adventures #1]]
+- [ ] Jul 1961: [[Tales to Astonish 21|Tales to Astonish #21]]
+- [ ] Jul 1961: [[Tales of Suspense 19|Tales of Suspense #19]]
+- [ ] Jul 1961: [[Amazing Adventures 2|Amazing Adventures #2]]
+- [ ] Aug 1961: [[Tales to Astonish 22|Tales to Astonish #22]]
+- [ ] Aug 1961: [[Tales of Suspense 20|Tales of Suspense #20]]
+- [ ] Aug 1961: [[Amazing Adventures 3|Amazing Adventures #3]]
+- [ ] Sep 1961: [[Tales to Astonish 23|Tales to Astonish #23]]
+- [ ] Sep 1961: [[Tales of Suspense 21|Tales of Suspense #21]]
+- [ ] Sep 1961: [[Amazing Adventures 4|Amazing Adventures #4]]
+- [ ] Oct 1961: [[Strange Tales 89|Strange Tales #89]]
+- [ ] Oct 1961: [[Journey into Mystery 73|Journey into Mystery #73]]
+- [ ] Oct 1961: [[Tales to Astonish 24|Tales to Astonish #24]]
+- [ ] Oct 1961: [[Tales of Suspense 22|Tales of Suspense #22]]
+- [ ] Oct 1961: [[Amazing Adventures 5|Amazing Adventures #5]]
+- [ ] Nov 1961: [[Amazing Adventures 6|Amazing Adventures #6]]

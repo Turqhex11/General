@@ -1,0 +1,48 @@
+{
+  "colorGroups": [
+    {
+      "query": "path:Characters",
+      "color": {
+        "a": 1,
+        "rgb": 15026253
+      }
+    },
+    {
+      "query": "path:Series",
+      "color": {
+        "a": 1,
+        "rgb": 4094970
+      }
+    },
+    {
+      "query": "path:Eras",
+      "color": {
+        "a": 1,
+        "rgb": 16103168
+      }
+    },
+    {
+      "query": "tag:#core",
+      "color": {
+        "a": 1,
+        "rgb": 3187820
+      }
+    },
+    {
+      "query": "tag:#extended",
+      "color": {
+        "a": 1,
+        "rgb": 1222036
+      }
+    },
+    {
+      "query": "tag:#optional",
+      "color": {
+        "a": 1,
+        "rgb": 9145752
+      }
+    }
+  ],
+  "showTags": false,
+  "showOrphans": true
+}
